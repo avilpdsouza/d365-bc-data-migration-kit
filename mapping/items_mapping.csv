@@ -1,0 +1,5 @@
+﻿SourceField,TargetField,Datatype,Notes
+ItemNo,No.,Code,Primary key
+Description,Description,Text,Truncate > 100 chars
+UnitCost,Unit Cost,Decimal,2dp
+UnitPrice,Unit Price,Decimal,2dp
